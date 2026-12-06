@@ -1,0 +1,6 @@
+id_segmento,segmento,descripcion
+1,Preventivo de bajo uso,Clientes jóvenes/adultos que casi no usan la póliza; perciben poco valor.
+2,Familias de uso moderado,Uso regular de consultas y farmacia; sensibles a la prima.
+3,Alto uso crónico,Uso intensivo por condiciones de largo plazo; valoran la continuidad.
+4,Senior consolidado,Mayor edad y antigüedad; fidelizados pero sensibles a incrementos.
+5,Nuevos digitales,"Poca antigüedad, canal digital; comparan alternativas con facilidad."
