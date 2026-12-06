@@ -25,6 +25,8 @@ Asesor → Validación de entrada → Agente ReAct (create_agent + LLM + system 
                                      ▼
                    Datos sintéticos (CSV) → Respuesta
 ```
+<img width="4032" height="1531" alt="image" src="https://github.com/user-attachments/assets/051e0fea-3b79-45f4-902a-9d9c4c3d63d4" />
+
 
 **Principio de diseño:** el modelo de ML predice, las reglas validan, el LLM orquesta y explica, y el humano confirma.
 
